@@ -160,6 +160,11 @@ def select_shallow_thinking_agent(provider) -> str:
             ("GPT-OSS:latest (20B, local)", "gpt-oss:latest"),
             ("GLM-4.7-Flash:latest (30B, local)", "glm-4.7-flash:latest"),
         ],
+        "claude_code": [
+            ("Claude Sonnet 4.6 - Fast, via Claude Code CLI", "claude-sonnet-4-6"),
+            ("Claude Haiku 4.5 - Ultra-fast, via Claude Code CLI", "claude-haiku-4-5"),
+            ("Claude Opus 4.6 - Premium, via Claude Code CLI", "claude-opus-4-6"),
+        ],
     }
 
     choice = questionary.select(
@@ -228,6 +233,11 @@ def select_deep_thinking_agent(provider) -> str:
             ("GPT-OSS:latest (20B, local)", "gpt-oss:latest"),
             ("Qwen3:latest (8B, local)", "qwen3:latest"),
         ],
+        "claude_code": [
+            ("Claude Opus 4.6 - Premium, via Claude Code CLI", "claude-opus-4-6"),
+            ("Claude Sonnet 4.6 - Fast, via Claude Code CLI", "claude-sonnet-4-6"),
+            ("Claude Haiku 4.5 - Ultra-fast, via Claude Code CLI", "claude-haiku-4-5"),
+        ],
     }
 
     choice = questionary.select(
@@ -262,6 +272,7 @@ def select_llm_provider() -> tuple[str, str]:
         ("xAI", "https://api.x.ai/v1"),
         ("Openrouter", "https://openrouter.ai/api/v1"),
         ("Ollama", "http://localhost:11434/v1"),
+        ("Claude_Code", ""),
     ]
     
     choice = questionary.select(
