@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "tradingagents": {
+      "command": "python",
+      "args": ["mcp_server.py"],
+      "cwd": "/home/bar/Projects/TradingAgents"
+    }
+  }
+}
