@@ -145,6 +145,12 @@ class TradingAgentsGraph:
             if reasoning_effort:
                 kwargs["reasoning_effort"] = reasoning_effort
 
+        elif provider == "claude_code":
+            for key in ("claude_code_path", "claude_code_timeout", "claude_code_working_dir"):
+                val = self.config.get(key)
+                if val is not None:
+                    kwargs[key] = val
+
         return kwargs
 
     def _create_tool_nodes(self) -> Dict[str, ToolNode]:

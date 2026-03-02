@@ -15,6 +15,10 @@ DEFAULT_CONFIG = {
     # Provider-specific thinking configuration
     "google_thinking_level": None,      # "high", "minimal", etc.
     "openai_reasoning_effort": None,    # "medium", "high", "low"
+    # Claude Code via tmux settings (used when llm_provider is "claude_code")
+    "claude_code_path": "claude",
+    "claude_code_timeout": 180,
+    "claude_code_working_dir": None,  # defaults to cwd
     # Debate and discussion settings
     "max_debate_rounds": 1,
     "max_risk_discuss_rounds": 1,
