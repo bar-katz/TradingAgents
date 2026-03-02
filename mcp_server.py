@@ -63,5 +63,9 @@ def analyze_stock(
         return f"Analysis failed: {exc}\n\n{tb}"
 
 
-if __name__ == "__main__":
+def main():
     mcp.run()
+
+
+if __name__ == "__main__":
+    main()
