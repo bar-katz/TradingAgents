@@ -50,6 +50,7 @@ class ClaudeCodeBridge:
             self._ensure_session()
 
             cmd = (
+                f"unset CLAUDECODE; "
                 f"{self._claude_path} -p "
                 f"--system-prompt-file {sys_file} "
                 f"--output-format text "
