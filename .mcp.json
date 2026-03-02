@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tradingagents": {
+      "command": "/home/bar/Projects/TradingAgents/venv/bin/python3",
+      "args": ["/home/bar/Projects/TradingAgents/mcp_server.py"]
+    }
+  }
+}
